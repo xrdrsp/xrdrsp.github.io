@@ -26,7 +26,7 @@
 
         <p><b>定义 3.</b> 设 $f(x) \in L_{2\pi}^2$. 记 
         \[\norm{f}_2 := \left(\frac{1}{\pi}\int_0^{2\pi} f^2(x) \dd x\right)^{\frac{1}{2}},\]
-        并称其为 $f$ 的 $L^2$ 范数 ; 对 $f(x), g(x) \in L_{2\pi}^2$ 记内积 $\langle f, g\rangle := \frac{1}{\pi} \int_0^{2\pi} f(x) g(x) \dd x$, 于是 $\norm{f}_2^2 = \langle f, f\rangle$.</p>
+        注意到 $\norm{f}_2 = 0$ 蕴含 $f = 0$ 几乎处处成立, 我们称 $\norm{f}$ 为 $f$ 的 $L^2$ 范数 ; 对 $f(x), g(x) \in L_{2\pi}^2$ 记内积 $\langle f, g\rangle := \frac{1}{\pi} \int_0^{2\pi} f(x) g(x) \dd x$, 于是 $\norm{f}_2^2 = \langle f, f\rangle$.</p>
 
         <p><b>命题 4.</b> 设 $f(x) \in L_{2\pi}^2$, 且 $f(x)$ 的 Fourier 级数为 $\frac{a_0}{2} + \sum_{n = 1}^\infty (a_n\cos nx + b_n\sin nx)$, 其部分和为 $S_n (f, x) = \frac{a_0}{2} + \sum_{k = 1}^n (a_k\cos kx + b_k\sin kx)$, 那么以下三个等式成立:
         \[\begin{align}
@@ -187,7 +187,7 @@
         \end{aligned}\]
         即 $F_n(f, x) \rightrightarrows f(x)$.
         </p>
-        <p>于是, 下述的 Weierstraß 第二逼近定理等诸多结论是直接的.</p>
+        <p>于是, 下述的 Weierstraß 第二逼近定理等诸结论是直接的.</p>
         <p><b>定理 14. (Weierstraß)</b> 任何周期连续函数都可以被三角多项式一致逼近.</p>
         <p><b>命题 15.</b> 设 $f$ 为连续周期函数. 它的 Fourier 级数若收敛, 则必收敛到自身.</p>
         <p><b>证明.</b> 设 $f$ 的 Fourier 级数收敛到 $g$, 则其部分和的平均值也收敛到 $g$. 由定理 13 知道 $g$ 就是 $f$ 自身.</p>
